@@ -16,7 +16,7 @@ def show_live_media_banner():
 |  _| | '_ \| __/ _ \ '__| __/ _` | | '_ \| '_ ` _ \ / _ \ '_ \| __|
 | |___| | | | ||  __/ |  | || (_| | | | | | | | | | |  __/ | | | |_ 
 |_____|_| |_|\__\___|_|   \__\__,_|_|_| |_|_| |_| |_|\___|_| |_|\__|""" + "\033[0m")
-    print("\033[0;90mDEVELOPMENT • AUTOMATION • OPEN SOURCE • AI INNOVATION • DIGITAL SOLUTIONS\033[0m\n")
+    print("\033[0;94mDEVELOPMENT • AUTOMATION • OPEN SOURCE • AI INNOVATION • DIGITAL SOLUTIONS\033[0m\n")
 
 import phonenumbers
 from phonenumbers import geocoder, carrier, timezone
