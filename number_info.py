@@ -56,7 +56,6 @@ def get_number_info(number_str):
 
 if __name__ == "__main__":
     show_live_media_banner()
-    show_live_media_banner()
     parser = argparse.ArgumentParser(description="LiveMedia Number Info Tool")
     parser.add_argument("-n", "--number", required=True, help="Phone number with country code (e.g., +919876543210)")
     args = parser.parse_args()
